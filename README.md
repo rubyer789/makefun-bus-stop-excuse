@@ -5,5 +5,7 @@ A tiny program that prints one sentence spoken by a bus that drove past a waitin
 Run:
 
 ```bash
-python3 entry.py
+python3 main.py
 ```
+
+Entrant declaration: I usually reside in mainland China and am entering truthfully without any location workaround.
