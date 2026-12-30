@@ -8,4 +8,5 @@ Run:
 python3 main.py
 ```
 
-Entrant declaration: I usually reside in mainland China and am entering truthfully without any location workaround.
+
+
